@@ -12,19 +12,19 @@ A Streamlit-based dashboard for validating customer datasets, detecting missing 
 
 ## Features
 
- Data Validation
- Missing Value Detection
- Data Quality Score
- KPI Metrics
- City Distribution Analysis
- Email Domain Analysis
- Dataset Statistics
- Downloadable Reports
- Interactive Filters
+- Data Validation
+- Missing Value Detection
+- Data Quality Score
+- KPI Metrics
+- City Distribution Analysis
+- Email Domain Analysis
+- Dataset Statistics
+- Downloadable Reports
+- Interactive Filters
 
 ## Tech Stack
 
- Python
- Streamlit
- Pandas
- Matplotlib
+- Python
+- Streamlit
+- Pandas
+- Matplotlib
