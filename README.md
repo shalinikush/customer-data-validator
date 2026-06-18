@@ -1,15 +1,30 @@
 # Customer Data Validation Dashboard
 
-A Streamlit-based application for validating customer datasets.
+A Streamlit-based dashboard for validating customer datasets, detecting missing values, checking data quality, generating reports, and visualizing insights.
 
-Features:
- Missing value detection
- Duplicate detection
- Email validation
- Phone validation
- Data quality score
- Interactive charts
- Dataset filtering
- Download reports
+## Live Demo
 
-Built using Python, Pandas, Matplotlib and Streamlit.
+🔗 https://customer-data-validator-698lkhm2yruvtxqwtjcrst.streamlit.app/
+
+## GitHub Repository
+
+🔗 https://github.com/shalinikush/customer-data-validator
+
+## Features
+
+ Data Validation
+ Missing Value Detection
+ Data Quality Score
+ KPI Metrics
+ City Distribution Analysis
+ Email Domain Analysis
+ Dataset Statistics
+ Downloadable Reports
+ Interactive Filters
+
+## Tech Stack
+
+ Python
+ Streamlit
+ Pandas
+ Matplotlib
